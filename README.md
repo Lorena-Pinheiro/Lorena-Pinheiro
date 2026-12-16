@@ -12,8 +12,8 @@
 <!-- PROFILE -->
 <table align="center">
 <tr>
-<th width="218">Lorena-Pinheiro</th>
-<th width="377">About Me</th>
+<th width="180">Lorena-Pinheiro</th>
+<th width="360">About Me</th>
 </tr>
 <tr>
 <td valign="top">
@@ -56,8 +56,8 @@ attached now.
 <td>
 <p>
 <!-- Linkedin -->
-<img src="./assets/images/linkedin.png" alt="Gmail Logo" /> 
-<a href="#"><strong>Lorena Pinheiro</strong></a>
+<img src="./assets/images/linkedin.png" alt="Linkedin Logo" /> 
+<a href="https://br.linkedin.com/in/lorena-pinheiro-a447b6154"><strong>Lorena Pinheiro</strong></a>
 <br>
 
 <!-- Gmail -->
