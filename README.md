@@ -2,8 +2,8 @@
 <img src="./assets/borders/top.png" width="100%" align="center" alt="Top Banner" />
 
 <div>
-<img src="./assets/borders/side.png" width="1.66875%" align="left" alt="Left Banner" />
-<img src="./assets/borders/side.png" width="1.6685%" align="right" alt="Right Banner" />
+<img src="./assets/borders/side.png" width="0.7%" align="left" alt="Left Banner" />
+<img src="./assets/borders/side.png" width="0.7%" align="right" alt="Right Banner" />
 
 
 <div align="center">
