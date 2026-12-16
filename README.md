@@ -105,7 +105,7 @@ Website for a fictional animal welfare organization.
 <!-- END SKILLS -->
 
 <!-- MUSIC -->
-<td colspan="12" valign="top">
+<td colspan="12" valign="top" align="center">
 <p>
 <a href="https://open.spotify.com/user/583f891p2x1aktlqnp7y782el?si=97c7e20dbc1940c1">
 <picture>
@@ -116,7 +116,7 @@ srcset="https://raw.githubusercontent.com/Lorena-Pinheiro/Lorena-Pinheiro/vinilo
 
 <img
 src="https://raw.githubusercontent.com/Lorena-Pinheiro/Lorena-Pinheiro/vinilo/vinilo.svg"
-width="200"
+width="300"
 />
 </picture>
 </a>

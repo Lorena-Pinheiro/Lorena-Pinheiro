@@ -63,8 +63,8 @@ jobs:
 
               return `
               <tr>
-              <td><img width="60" src="${avatar}" alt="${user}"/></td>
-              <td>
+              <td colspan="40" align="center"><img width="40" src="${avatar}" alt="${user}"/></td>
+              <td colspan="16">
               <p><a href="${url}"><strong>${user} • ${date}</strong></a><br/>${truncateString(text, 125)}</p>
               </td>
               </tr>
