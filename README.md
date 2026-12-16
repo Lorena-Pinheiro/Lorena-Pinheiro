@@ -13,7 +13,7 @@
 <table align="center">
 <tr>
 <th width="220">Lorena-Pinheiro</th>
-<th width="250">About Me</th>
+<th width="379">About Me</th>
 </tr>
 <tr>
 <td valign="top">
