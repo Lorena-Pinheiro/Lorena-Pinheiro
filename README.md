@@ -2,21 +2,20 @@
 <img src="./assets/borders/top.png" width="100%" align="center" alt="Top Banner" />
 
 <div>
-<img src="./assets/borders/side.png" width="0.7%" align="left" alt="Left Banner" />
-<img src="./assets/borders/side.png" width="0.7%" align="right" alt="Right Banner" />
-
+<img src="./assets/borders/left.png" width="4.66875%" align="left" alt="Left Banner" />
+<img src="./assets/borders/right.png" width="4.6685%" align="right" alt="Right Banner" />
 
 <div align="center">
 <br />
 
-<!-- PROFILE -->
 <table align="center">
+<!-- PROFILE -->
 <tr>
-<th width="180">Lorena-Pinheiro</th>
-<th width="360">About Me</th>
+<th colspan="10" width="220">Lorena-Pinheiro</th>
+<th colspan="10" width="250">About Me</th>
 </tr>
 <tr>
-<td valign="top">
+<td colspan="10" valign="top">
 <img src="./assets/gifs/catTyping.gif" width="150" alt="Cat typing"/>
 <p>"Na minha máquina funciona"</p>
 <p>
@@ -27,7 +26,7 @@ Brazil
 </p>
 <p>First Login: 03/03/2005</p>
 </td>
-<td valign="top">
+<td colspan="10" valign="top">
 <strong>Hellous, I’m Lorena, but you can call me Lory :D</strong>
 <p>
 Brazilian junior fullstack dev, computer enthusiast, and lover of
@@ -40,78 +39,60 @@ attached now.
 </p>
 </td>
 </tr>
-</table>
 <!-- END PROFILE -->
 
-
-<!-- CONTACT -->
-<table align="left">
 <tr>
-<td>
+<!-- CONTACT -->
+<td colspan="8" valign="top">
 <b>Contacting Lorena</b>
 </td>
-</tr>
-
-<tr>
-<td>
-<p>
-<!-- Linkedin -->
-<img src="./assets/images/linkedin.png" alt="Linkedin Logo" /> 
-<a href="https://br.linkedin.com/in/lorena-pinheiro-a447b6154"><strong>Lorena Pinheiro</strong></a>
-<br>
-
-<!-- Gmail -->
-<img src="./assets/images/gmail.png" alt="Gmail Logo" /> 
-<a href="#"><strong>loryfpinheiro@gmail.com</strong></a>
-<br>
-
-<!-- Discord -->
-<img src="./assets/images/discord.png" alt="Discord Logo" /> 
-<a href="#"><strong>Lorys</strong></a>
-</p>
-</td>
-</tr>
-</table>
 <!-- END CONTACT -->
 
-
 <!-- PROJECTS -->
-<table align="right">
-<tr>
-<td colspan="2">
+<td colspan="12" valign="top">
 <b>Lorena’s Latest Projects</b>
 </td>
+<!-- END PROJECTS -->
 </tr>
 
 <tr>
+<td colspan="8" rowspan="2" valign="top">
+<p>
+<img src="./assets/images/linkedin.png" alt="LinkedIn" />&nbsp;<a href="#">Lorena Pinheiro</a><br/>
+<img src="./assets/images/gmail.png" alt="Gmail" />&nbsp;<a href="#">loryfpinheiro@gmail.com</a><br/>
+<img src="./assets/images/discord.png" alt="Discord" />&nbsp;<a href="#">Lorys</a>
+</p>
+</td>
 <td><a href="https://github.com/Lorena-Pinheiro/Laranet"><strong>Laranet</strong></a></td>
-<td>
-<p>A PHP framework built from scratch for learning,<br/>
-inspired by Laravel and .NET (hence the name :P)</p>
+<td colspan="9">
+A PHP framework built from scratch for learning, inspired by Laravel and .NET (hence the name :P)
 </td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/VoucherDesenvSenacHub/SOSpatinhas"><strong>SOSPatinhas</strong></a></td>
-<td>
-<p>Final Project for the Senac Voucher Desenvolvedor<br/>
-course. Website for a fictional animal welfare<br/>organization.</p>
+<td colspan="9">
+Final Project for the Senac Voucher Desenvolvedor course. Website for a fictional animal welfare organization.
 </td>
 </tr>
-</table>
-<!-- END PROJECTS -->
 
-
-<!-- SKILLS -->
-<table align="left">
 <tr>
-<td>
+<!-- SKILLS -->
+<td colspan="8" valign="top">
 <b>Lorena’s Skills</b>
 </td>
+<!-- END SKILLS -->
+
+<!-- MUSIC -->
+<td colspan="12" valign="top">
+<b>Lorena’s Music</b>
+</td>
+<!-- END MUSIC -->
 </tr>
 
 <tr>
-<td>
+<!-- SKILLS -->
+<td colspan="8" valign="top">
 <p>
 <strong>Frontend:</strong> Angular, React<br/>
 <strong>Backend:</strong> Laravel, .Net<br/>
@@ -119,21 +100,11 @@ course. Website for a fictional animal welfare<br/>organization.</p>
 <strong>Languages:</strong> PHP, C, C#,<br/>Python, Javascript, Typescript
 </p>
 </td>
-</tr>
-</table>
 <!-- END SKILLS -->
 
-
 <!-- MUSIC -->
-<table align="right">
-<tr>
-<td>
-<b>Lorena’s Music</b>
-</td>
-</tr>
-
-<tr>
-<td>
+<td colspan="12" valign="top">
+<p>
 <a href="https://open.spotify.com/user/583f891p2x1aktlqnp7y782el?si=97c7e20dbc1940c1">
 <picture>
 <source
@@ -147,83 +118,54 @@ width="400"
 />
 </picture>
 </a>
-</td>
-</tr>
-</table>
-<!-- END MUSIC -->
-
-
-<!-- LANGUAGES -->
-<table align="left">
-<tr>
-<td>
-<b>Lorena’s Languages Skills</b>
-</td>
-</tr>
-
-<tr>
-<td>
-<p>
-<strong>Portuguese</strong><span>&nbsp;&nbsp;</span> 
-<img src="./assets/images/ptBrLvl.png" alt="PT BR level" /> 
-<br>
-<strong>English</strong><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> 
-<img src="./assets/images/engLvl.png" alt="PT BR level" /> 
-<br>
-<strong>Japanese</strong><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> 
-<img src="./assets/images/jpLvl.png" alt="PT BR level" /> 
 </p>
 </td>
+<!-- END MUSIC -->
 </tr>
-</table>
+
+<tr>
+<!-- LANGUAGES -->
+<td colspan="8" valign="top">
+<b>Lorena’s Languages Skills</b>
+</td>
 <!-- END LANGUAGES -->
 
-
 <!-- FRIENDS -->
-<table align="right">
-<tr>
-<td colspan="4">
+<td colspan="12" valign="top">
 <b>Lorena’s Friend Space (Top 8)</b>
 </td>
 </tr>
-
 <tr>
-<td>
-<a href="https://github.com/Yasmin-Leticia">Min<br><img width="80" src="https://avatars.githubusercontent.com/u/168841986?v=4" alt="yasmin" /></a>
+<td colspan="8" rowspan="2" valign="top">
+<p>
+<strong>Portuguese</strong><span>&nbsp;&nbsp;</span>
+<img src="./assets/images/ptBrLvl.png" alt="PT BR level" />
+<br>
+<strong>English</strong><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<img src="./assets/images/engLvl.png" alt="PT BR level" />
+<br>
+<strong>Japanese</strong><span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<img src="./assets/images/jpLvl.png" alt="PT BR level" />
+</p>
 </td>
-<td>
-<a href="https://github.com/iz4bella">Bela<br><img width="80" src="https://avatars.githubusercontent.com/u/168841645?v=4" alt="bella" /></a>
-</td>
-<td>
-<a href="https://github.com/KauaOSantos">Kauã<br><img width="80" src="https://avatars.githubusercontent.com/u/168841427?v=4" alt="kaua" /></a>
-</td>
-<td>
-<a href="https://github.com/augustocesarsouza">Guto<br><img width="80" src="https://avatars.githubusercontent.com/u/92819550?v=4" alt="augusto" /></a>
-</td>
+<td colspan="3" valign="top"><a href="https://github.com/Yasmin-Leticia">Min<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/168841986?v=4" alt="yasmin" /></a></td>
+<td colspan="3" valign="top"><a href="https://github.com/iz4bella">Bela<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/168841645?v=4" alt="bella" /></a></td>
+<td colspan="3" valign="top"><a href="https://github.com/KauaOSantos">Kauã<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/168841427?v=4" alt="kaua" /></a></td>
+<td colspan="3" valign="top"><a href="https://github.com/augustocesarsouza">Guto<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/92819550?v=4" alt="augusto" /></a></td>
 </tr>
 <tr>
-<td>
-<a href="https://github.com/Tewdric">Manoel<br><img width="80" src="https://avatars.githubusercontent.com/u/140553447?v=4" alt="manoel" /></a>
-</td>
-<td>
-<a href="https://github.com/Marllon-Wski">Marllon<br><img width="80" src="https://avatars.githubusercontent.com/u/100104015?v=4" alt="marllon" /></a>
-</td>
-<td>
-<a href="https://github.com/GravenaBarros">Gravena<br><img width="80" src="https://avatars.githubusercontent.com/u/132004805?v=4" alt="gravena" /></a>
-</td>
-<td>
-<a href="https://github.com/bycato">Cato<br><img width="80" src="https://avatars.githubusercontent.com/u/201806339?v=4" alt="cato" /></a>
-</td>
+<td colspan="3" valign="top"><a href="https://github.com/Tewdric">Manoel<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/140553447?v=4" alt="manoel" /></a></td>
+<td colspan="3" valign="top"><a href="https://github.com/Marllon-Wski">Marllon<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/100104015?v=4" alt="marllon" /></a></td>
+<td colspan="3" valign="top"><a href="https://github.com/GravenaBarros">Gravena<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/132004805?v=4" alt="gravena" /></a></td>
+<td colspan="3" valign="top"><a href="https://github.com/bycato">Cato<br><img width="80" height="80" src="https://avatars.githubusercontent.com/u/201806339?v=4" alt="cato" /></a></td>
 </tr>
-</table>
 <!-- END FRIENDS -->
 
-<p><img src="./assets/gifs/blue.gif" width="150" alt="Blue"/></p>
+
 
 <!-- GUESTBOOK -->
-<table align="center">
 <tr>
-<td colspan="2">
+<td colspan="20">
 <p>
 <strong>Lorena’s Guestbook <a href="https://github.com/Lorena-Pinheiro/Lorena-Pinheiro/issues/1">(add an entry)</a></strong>
 </p>
@@ -231,51 +173,50 @@ width="400"
 </tr>
 
 <!-- ENTRY -->
+<tr>
+<td colspan="2"><img width="60" src="https://avatars.githubusercontent.com/u/312966981?v=4" alt="rafael-notacontrol"/></td>
+<td colspan="18">
+<p><a href="https://github.com/rafael-notacontrol"><strong>rafael-notacontrol • 18/09/2026</strong></a><br/>Não confunda cansaço com incapacidade. Talvez você só precise descansar.</p>
+</td>
+</tr>
 
-  <tr>
-  <td><img width="60" src="https://avatars.githubusercontent.com/u/312966981?v=4" alt="rafael-notacontrol"/></td>
-  <td>
-  <p><a href="https://github.com/rafael-notacontrol"><strong>rafael-notacontrol • 18/09/2026</strong></a><br/>Não confunda cansaço com incapacidade. Talvez você só precise descansar.</p>
-  </td>
-  </tr>
-  
-  <tr>
-  <td><img width="60" src="https://avatars.githubusercontent.com/u/92819550?v=4" alt="augustocesarsouza"/></td>
-  <td>
-  <p><a href="https://github.com/augustocesarsouza"><strong>augustocesarsouza • 18/09/2026</strong></a><br/>Jogue Jogo FPS please!</p>
-  </td>
-  </tr>
-  
-  <tr>
-  <td><img width="60" src="https://avatars.githubusercontent.com/u/100919012?v=4" alt="neliocarlos"/></td>
-  <td>
-  <p><a href="https://github.com/neliocarlos"><strong>neliocarlos • 18/09/2026</strong></a><br/>Beba água</p>
-  </td>
-  </tr>
-  
-  <tr>
-  <td><img width="60" src="https://avatars.githubusercontent.com/u/134300551?v=4" alt="nicolasmleloy"/></td>
-  <td>
-  <p><a href="https://github.com/nicolasmleloy"><strong>nicolasmleloy • 18/09/2026</strong></a><br/>Olá, mundo!</p>
-  </td>
-  </tr>
-  
-  <tr>
-  <td><img width="60" src="https://avatars.githubusercontent.com/u/140553447?v=4" alt="Tewdric"/></td>
-  <td>
-  <p><a href="https://github.com/Tewdric"><strong>Tewdric • 18/09/2026</strong></a><br/>Em todos esses anos nessa industria vital, essa é a...</p>
-  </td>
-  </tr>
-  <!-- END ENTRY -->
-</table>
+<tr>
+<td colspan="2"><img width="60" src="https://avatars.githubusercontent.com/u/92819550?v=4" alt="augustocesarsouza"/></td>
+<td colspan="18">
+<p><a href="https://github.com/augustocesarsouza"><strong>augustocesarsouza • 18/09/2026</strong></a><br/>Jogue Jogo FPS please!</p>
+</td>
+</tr>
+
+<tr>
+<td colspan="2"><img width="60" src="https://avatars.githubusercontent.com/u/100919012?v=4" alt="neliocarlos"/></td>
+<td colspan="18">
+<p><a href="https://github.com/neliocarlos"><strong>neliocarlos • 18/09/2026</strong></a><br/>Beba água</p>
+</td>
+</tr>
+
+<tr>
+<td colspan="2"><img width="60" src="https://avatars.githubusercontent.com/u/134300551?v=4" alt="nicolasmleloy"/></td>
+<td colspan="18">
+<p><a href="https://github.com/nicolasmleloy"><strong>nicolasmleloy • 18/09/2026</strong></a><br/>Olá, mundo!</p>
+</td>
+</tr>
+
+<tr>
+<td colspan="2"><img width="60" src="https://avatars.githubusercontent.com/u/140553447?v=4" alt="Tewdric"/></td>
+<td colspan="18">
+<p><a href="https://github.com/Tewdric"><strong>Tewdric • 18/09/2026</strong></a><br/>Em todos esses anos nessa industria vital, essa é a...</p>
+</td>
+</tr>
+<!-- END ENTRY -->
 <!-- END GUESTBOOK -->
+</table>
 <br/>
 <br/>
 
 <!-- INSPIRED BY -->
-<p>Profile inspired by: 
-<a href="https://github.com/BrunnerLivio">Livio Brunner</a>, 
-<a href="https://github.com/fnky">Christian Petersen</a>, 
+<p>Profile inspired by:
+<a href="https://github.com/BrunnerLivio">Livio Brunner</a>,
+<a href="https://github.com/fnky">Christian Petersen</a>,
 <a href="https://github.com/ibtriz">Beatriz</a>
 <a href="https://github.com/ram6738">commitSpring</a>,
 </p>
