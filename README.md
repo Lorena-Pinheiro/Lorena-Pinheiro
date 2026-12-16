@@ -213,7 +213,6 @@ width="200"
 <!-- END GUESTBOOK -->
 </table>
 <br/>
-<br/>
 
 <!-- INSPIRED BY -->
 <p>Profile inspired by:
